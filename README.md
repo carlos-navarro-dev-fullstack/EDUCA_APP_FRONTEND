@@ -28,10 +28,10 @@
 ---
 
 ## 🧠 Estructura
-. api --> Configuración de Axios
-. components --> Componentes reutilizables (Header, etc.)
-. pages --> Vistas principales (Dashboard, Courses, etc.)
-. auth --> Autenticacion
+- `api` -> Configuración de Axios
+- `components` -> Componentes reutilizables (Header, etc.)
+- `pages` -> Vistas principales (Dashboard, Courses, etc.)
+- `auth` -> Autenticacion
 
 
 ---
